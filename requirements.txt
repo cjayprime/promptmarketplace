@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+openai
+pydantic
+fastapi-clerk-auth
+objexplore
+fastapi-throttle
+python-dotenv
